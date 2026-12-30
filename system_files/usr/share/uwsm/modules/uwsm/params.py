@@ -1,0 +1,10 @@
+PROJECT_NAME = "uwsm"
+PROJECT_VERSION = "0.28.0-1"
+BIN_NAME = "uwsm"
+BIN_PATH = "/usr/bin/uwsm"
+SH_BIN = "sh"
+WAITPID_BIN = "waitpid"
+WHIPTAIL_BIN = "whiptail"
+PKG_LIBEXEC_DIR = "/usr/lib/uwsm"
+SIMPLE_SLICES = False
+GSLICESUFFIX = "-graphical"

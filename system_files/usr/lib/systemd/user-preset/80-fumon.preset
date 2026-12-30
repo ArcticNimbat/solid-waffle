@@ -1,0 +1,3 @@
+# fumon.service, part of uwsm package
+
+enable fumon.service

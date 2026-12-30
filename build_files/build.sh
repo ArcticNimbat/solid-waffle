@@ -13,8 +13,7 @@ cp -avf "/ctx/system_files"/. /
 # https://mirrors.rpmfusion.org/mirrorlist?path=free/fedora/updates/43/x86_64/repoview/index.html&protocol=https&redirect=1
 
 # this installs a package from fedora repos
-dnf install -y foot
-dnf install -y kitty
+dnf5 install -y kitty
 
 # Use a COPR Example:
 #
@@ -22,9 +21,6 @@ dnf install -y kitty
 # dnf5 -y install package
 # Disable COPRs so they don't end up enabled on the final image:
 # dnf5 -y copr disable ublue-os/staging
-dnf -y copr enable lionheartp/Hyprland
-dnf -y install hyprland
-dnf -y copr disable lionheartp/Hyprland
 
 #### Example for enabling a System Unit File
 
