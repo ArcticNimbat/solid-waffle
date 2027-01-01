@@ -21,6 +21,7 @@ dnf5 install -y kitty
 # dnf5 -y install package
 # Disable COPRs so they don't end up enabled on the final image:
 # dnf5 -y copr disable ublue-os/staging
+dnf4 copr enable solopasha/hyprland
 
 #### Example for enabling a System Unit File
 
