@@ -22,9 +22,9 @@ dnf5 install kitty -y
 # dnf5 -y install package
 # Disable COPRs so they don't end up enabled on the final image:
 # dnf5 -y copr disable ublue-os/staging
-dnf5 copr enable solopasha/hyprland fedora-rawhide-x86_64 -y
+dnf5 copr enable nett00n/hyprland -y
 dnf5 install hyprland -y
-dnf5 copr enable solopasha/hyprland fedora-rawhide-x86_64 -y
+dnf5 copr enable nett00n/hyprland -y
 
 #### Example for enabling a System Unit File
 
