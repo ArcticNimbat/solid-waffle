@@ -14,6 +14,11 @@ cp -avf "/ctx/system_files"/. /
 
 # this installs a package from fedora repos
 dnf5 install dnf5-plugins -y
+
+dnf5 install NetworkManager -y
+dnf5 install NetworkManager-wifi -y
+dnf5 install NetworkManager-tui -y
+
 dnf5 install kitty -y
 
 # Use a COPR Example:
